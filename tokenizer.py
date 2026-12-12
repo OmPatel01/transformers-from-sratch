@@ -22,6 +22,7 @@ def build_vocab(sentences):
     for word in sorted(unique_words):
         vocab[word] = idx
         idx += 1
+    return vocab
 
 def encode(sentence, vocab):
     """Returns list of ids; unknown words map to UNK."""
